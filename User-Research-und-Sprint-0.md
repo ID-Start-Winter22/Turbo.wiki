@@ -29,3 +29,9 @@
 * Höflich
 * Jugendsprache
 ### Filtermöglichkeiten
+* Kosten
+* Personenanzahl
+* Draußen / drinnen
+* Zeitaufwand
+* Entfernung
+* Passiv / aktiv
