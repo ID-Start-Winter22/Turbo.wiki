@@ -33,5 +33,4 @@
 * Personenanzahl
 * Draußen / drinnen
 * Zeitaufwand
-* Entfernung
 * Passiv / aktiv
