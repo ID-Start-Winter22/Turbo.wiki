@@ -24,7 +24,6 @@
 * Zufallsprogramm
 * Freies Eingabetextfeld 
 * Fertige Antwortmöglichkeit
-### vorgefertigte & freie Eingabe
 ### Sprache
 * Förmlich
 * Höflich
