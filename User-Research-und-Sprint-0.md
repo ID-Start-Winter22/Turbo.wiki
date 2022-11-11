@@ -24,7 +24,6 @@
 * Zufallsprogramm
 * Freies Eingabetextfeld 
 * Fertige Antwortmöglichkeit
-### Sprache
 * Förmlich
 * Höflich
 * Jugendsprache
