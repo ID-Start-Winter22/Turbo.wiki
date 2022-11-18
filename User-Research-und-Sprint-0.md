@@ -33,3 +33,8 @@
 * Draußen / drinnen
 * Zeitaufwand
 * Passiv / aktiv
+
+
+## Logo/Namensideen
+Für die Identität eines Produktes ist ein aussagekräftiger Name und ein passendes Logo. Wir haben unsere Gedanken dazu in folgender Illustrator-Datei zusammengefasst:
+
