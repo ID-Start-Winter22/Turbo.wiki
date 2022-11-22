@@ -36,5 +36,5 @@
 
 
 ## Logo/Namensideen
-Für die Identität eines Produktes ist ein aussagekräftiger Name und ein passendes Logo. Wir haben unsere Gedanken dazu in folgender Illustrator-Datei zusammengefasst:
+Für die Identität eines Produktes ist ein aussagekräftiger Name und ein passendes Logo. Wir haben unsere Gedanken dazu in folgender Illustrator-Datei zusammengefasst: Design/turbo_logo.ai
 
