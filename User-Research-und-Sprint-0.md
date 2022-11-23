@@ -1,4 +1,23 @@
-## Auswertung der Umfrage
+# Umfrage/User Research
+Im Rahmen des User-Research haben wir eine Umfrage durchgeführt, um einen besseren Einblick in mögliche Use-Cases und potentielle User*innen zu bekommen. 
+
+## Fragebogen
+* Wie alt bist du?
+* Wo wohnst du?
+* Was ist dein Lieblingsausflug in und um München?
+* Unternimmst du gerne neue Dinge?
+* Wie wichtig ist es dir dabei, etwas außergewöhnliches zu unternehmen?
+* Welche Art von Unternehmungen interessieren dich am meisten?
+* Wie informierst du dich normalerweise über Unternehmungen?
+* Was stört dich beim Planen von Unternehmungen?
+* Wärst du bereit für Aktivitäten Geld auszugeben?
+* Würdest du einen Chatbot wie den oben vorgestellten Chatbot nutzen?
+* Welche Optionen würdest du dir für den Chatbot wünschen?
+* Soll der Chatbot dir vorgefertigte Antwortmöglichkeiten oder freie Texteingabe ermöglichen?
+* Wie soll der Chatbot mit dir reden?
+* Welche Filtermöglichkeiten (Personenzahl, Kosten,...) wünschst du dir?  
+
+## Zusammenfassende Auswertung der Umfrage
 ### Beispiele für Lieblingsausflüge:
 * Kino
 * Essen gehen
@@ -40,13 +59,37 @@
 <img width="796" alt="Bildschirmfoto 2022-11-22 um 19 48 50" src="https://user-images.githubusercontent.com/116880483/203397548-aa91a318-989b-44b3-896d-4259762554db.png">
 
 ## Personas
-Das Spektrum möglicher User*innen ist recht groß. Sowohl Personen aus München, Tourist*innen und Zugezogene können einen Nutzen aus Turbo ziehen. Die folgenden drei Personas bilden die Extreme der potentiellen User*innen:
+Das Spektrum möglicher User*innen ist recht groß. Sowohl Personen aus München, Tourist*innen und Zugezogene können einen Nutzen aus Turbo und dessen Funktionen ziehen. Die folgenden drei Personas bilden die Extreme der potentiellen User*innen:
 
 <img width="1165" alt="Bildschirmfoto 2022-11-23 um 18 03 13" src="https://user-images.githubusercontent.com/116880483/203607548-a9c5948b-64c1-4fe2-8faa-c7560e971211.png">
 
+# Charakter des Chatbots
+
+## Charakter "Turbo"
+* Geschlecht: unbestimmt
+* Art: Schnecke
+* dient nicht als "Kumpel" oder Gesprächspartner für Smalltalk
+* Keywords: freundlich, informativ, hilfsbereit, kreativ
+* Abneigungen: banale, "basic" Unternehmungen
+* Interessen: München, besondere Aktivitäten
 
 ## Logo/Namensideen
 Für die Identität eines Produktes ist ein aussagekräftiger Name und ein passendes Logo wichtig. Wir haben unsere Gedanken dazu in folgender Illustrator-Datei zusammengefasst: [Turbo.ai](https://github.com/ID-Start-Winter22/chat-team-6/blob/0e2f09b9ff71d6d3878d990e3f6f34118ed6459b/Design/turbo_logo.ai)
+### Namensideen
+*Daytivity
+*Idea Snail
+*Snaily
+*Snailtivities
+*Snacktivities
+*Snailing
+*Activitiesme
+
+Final:
+*Turbo (Zusammensetzung aus "Tour(ismus)" und "Bot"
+
+### Logo
+
+Die Anfänge findet man in der oben verlinkten Illustrator-Datei. 
 
 Die späteren Entwicklungsstufen folgen hier:
 
