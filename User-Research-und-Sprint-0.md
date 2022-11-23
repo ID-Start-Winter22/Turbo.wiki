@@ -99,4 +99,6 @@ Das vermutlich finale Logo ist das folgende:
 
 <img width="591" alt="Bildschirmfoto 2022-11-23 um 18 11 12" src="https://user-images.githubusercontent.com/116880483/203607886-93c08aff-1cd5-4d18-b4e3-e75a90341785.png">
 
+# Verhalten des Chatbots
 
+Um das Verhalten von Turbo in einem reale Use-Case darzustellen, haben wir ein Storyboard erstellt:
