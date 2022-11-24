@@ -102,3 +102,14 @@ Das vermutlich finale Logo ist das folgende:
 # Verhalten des Chatbots
 
 Um das Verhalten von Turbo in einem reale Use-Case darzustellen, haben wir ein Storyboard erstellt:
+
+<img width="1196" alt="Bildschirmfoto 2022-11-24 um 10 35 42" src="https://user-images.githubusercontent.com/116880483/203749537-c236b591-a586-4f8d-8cf0-d6cd738a0d92.png">
+
+<img width="1191" alt="Bildschirmfoto 2022-11-24 um 10 36 02" src="https://user-images.githubusercontent.com/116880483/203749575-d10aefec-0625-45e0-8d20-c3712eada9a2.png">
+
+<img width="1191" alt="Bildschirmfoto 2022-11-24 um 10 36 13" src="https://user-images.githubusercontent.com/116880483/203749591-99cfbab4-192e-4aac-9aa1-e279af0fb328.png">
+
+
+
+
+
