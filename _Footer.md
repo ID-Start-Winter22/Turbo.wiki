@@ -1,5 +1,6 @@
 ##Wer sind wir?
-<a <img src="https://i.ibb.co/P12YQZR/y.png" alt="y" border="0"></a>
+![](https://imagizer.imageshack.com/img922/5307/U91uOg.png)
+
 
 # Turbo, der etwas andere Tourismus-Chatbot ^^
 
