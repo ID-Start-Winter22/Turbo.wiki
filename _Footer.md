@@ -1,28 +1,2 @@
-# Turbo-Team
-![](https://imagizer.imageshack.com/img922/5307/U91uOg.png)
 
-
-# Turbo, der etwas andere Tourismus-Chatbot ^^
-
-Wer kennt es nicht: man plant eine Reise oder einen Tagesausflug, hat aber keine Ahnung, was man am Ziel eigentlich unternehmen soll. Die klassischen Ausflugsziele sind zu langweilig, man möchte etwas besonderes erleben. Etwas zum angeben, zum posten. Beispiel München: warum Marienplatz und Stachus, wenn man bei _Zero Latency_ zusammen mit Freund*innen VR-Spiele spielen kann. 
-
-## Was kann Turbo?
-* Sehenswürdigkeiten/Aktivitäten vorschlagen
-* Tipps für Ausflüge und Restaurants geben
-* Öffnungszeiten und Preise anzeigen
-* Basierend auf Wetter, Zeit und Budget eine tolle Beschäftigung finden
-
-## Was kann Turbo nicht?
-* Navigieren
-* Sprachanfragen verarbeiten
-* Tickets kaufen, Tische reservieren, Plätze buchen
-
-## Warum will ich Turbo als Nutzer*in verwenden?
-* Ohne großen Rechercheaufwand München entdecken
-* Neue Aktivitäten finden, die nicht dem 08/15-Standard entsprechen
-* Besondere Erfahrungen sammeln
-
-## Wo kann Turbo eingesetzt werden?
-* Messengerdienste (Whatsapp, Telegram)
-* Tourismus-Blogs/-Websites
-* Website der Stadt (muenchen.de)
+![](https://imagizer.imageshack.com/img924/7264/jW5i18.jpg)
