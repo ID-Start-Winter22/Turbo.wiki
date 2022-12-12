@@ -59,7 +59,7 @@ Im Rahmen des User-Research haben wir eine Umfrage durchgeführt, um einen besse
 <img width="796" alt="Bildschirmfoto 2022-11-22 um 19 48 50" src="https://user-images.githubusercontent.com/116880483/203397548-aa91a318-989b-44b3-896d-4259762554db.png">
 
 ## Personas
-Das Spektrum möglicher User*innen ist recht groß. Sowohl Personen aus München, Tourist*innen und Zugezogene können einen Nutzen aus Turbo und dessen Funktionen ziehen. Die folgenden drei Personas bilden die Extreme der potentiellen User*innen:
+Das Spektrum möglicher User*innen ist recht groß. Sowohl Personen aus München, Tourist:innen und Zugezogene können einen Nutzen aus Turbo und dessen Funktionen ziehen. Die folgenden drei Personas bilden die Extreme der potentiellen User:innen:
 
 <img width="1165" alt="Bildschirmfoto 2022-11-23 um 18 03 13" src="https://user-images.githubusercontent.com/116880483/203607548-a9c5948b-64c1-4fe2-8faa-c7560e971211.png">
 
