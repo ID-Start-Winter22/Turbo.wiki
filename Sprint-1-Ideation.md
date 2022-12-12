@@ -3,7 +3,7 @@
 
 Wir haben die verschiedenen Pfade, die eine Person bei Benutzung des Chatbots, durchlaufen kann, mithilfe einer Mindmap visualisiert.
 
-[MindMap Aktivitäten] (https://miro.com/app/board/uXjVP_nffeM=/?share_link_id=386661299884)
+[MindMap Aktivitäten](https://miro.com/app/board/uXjVP_nffeM=/?share_link_id=386661299884)
 
 # MVA Minimum Viable Assistant
 ## Conversation Design Canvas
