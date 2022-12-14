@@ -17,5 +17,5 @@ Die später anzuzeigenden Elemente haben wir zunächst in einer Liste sortiert, 
 ## Conversation Design Worksheet
 ![Conversation Design Worksheet](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20worksheet.PNG)
 
-##Geschichte
+## Geschichte
 Turbo ist nicht nur ein wunderbarer Helfer wenn man mal nicht weiß, was man als nächstes machen kann, er hat auch noch eine schöne Geschichte zu sich, die er euch kurz erzählen möchte.
