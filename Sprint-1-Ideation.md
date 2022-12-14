@@ -5,9 +5,17 @@ Wir haben die verschiedenen Pfade, die eine Person bei Benutzung des Chatbots, d
 
 [MindMap Aktivitäten](https://miro.com/app/board/uXjVP_nffeM=/?share_link_id=386661299884)
 
+Die später anzuzeigenden Elemente haben wir zunächst in einer Liste sortiert, damit diese lediglich noch in den Code eingefügt werden müssen.
+
+[Aktivitäten Tabelle](https://righteous-parade-6c7.notion.site/Aktivit-ten-e864064ce4414b69be7d6258a02e2302)
+
+
 # MVA Minimum Viable Assistant
 ## Conversation Design Canvas
 ![Conversation Design Canvas](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20Systems.PNG)
 
 ## Conversation Design Worksheet
 ![Conversation Design Worksheet](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20worksheet.PNG)
+
+##Geschichte
+Turbo ist nicht nur ein wunderbarer Helfer wenn man mal nicht weiß, was man als nächstes machen kann, er hat auch noch eine schöne Geschichte zu sich, die er euch kurz erzählen möchte.
