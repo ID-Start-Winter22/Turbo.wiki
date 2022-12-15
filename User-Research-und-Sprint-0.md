@@ -61,7 +61,7 @@ Im Rahmen des User-Research haben wir eine Umfrage durchgeführt, um einen besse
 ## Personas
 Das Spektrum möglicher User*innen ist recht groß. Sowohl Personen aus München, Tourist:innen und Zugezogene können einen Nutzen aus Turbo und dessen Funktionen ziehen. Die folgenden drei Personas bilden die Extreme der potentiellen User:innen:
 
-![Persona 1](https://github.com/ID-Start-Winter22/chat-team-6/blob/23be42c98758dcd2cd5052b386d24c45f48f0454/Design/Persona%201.PNG)
+[Personas](<a href="https://ibb.co/dLWPGSr"><img src="https://i.ibb.co/nng7zTb/Persona-1.png" alt="Persona-1" border="0"></a> <a href="https://ibb.co/23gYKN2"><img src="https://i.ibb.co/yFWBsST/Persona-2.png" alt="Persona-2" border="0"></a> <a href="https://ibb.co/80wYbjy"><img src="https://i.ibb.co/DtFrY7B/Persona-3.png" alt="Persona-3" border="0"></a>)
 
 # Charakter des Chatbots
 
