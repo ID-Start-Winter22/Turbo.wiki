@@ -33,3 +33,9 @@ Damit auch unser Logo noch besser auf den Charakter des Chatbots passt, haben wi
 In dem Zuge des neuen Logos, haben wir uns auch dazu entschieden, von dem auf Dauer doch eher anstrengend wirkenden Grün, zu einem anderen farblichen Ton zu wechseln.
 
 ![Render](https://github.com/ID-Start-Winter22/Turbo/blob/9f6b5c3c8ee8bf1882e2e3a745bc5590fff2fd60/Design/render%2001%20turbo.png)
+
+# Implementierung
+Um dem Nutzer sie Bedienung des Chatbots zu erleichtern, wurden Kategorien erstellt, zwischen denen ausgewählt werden kann, die der Nutzer nur anklicken muss und keine komplizierten Sätze schreiben muss, die der Chatbot am Ende nicht erkennen kann.
+Zudem wurden neue Aktivitäten aus unserer eigenen erstellten "Datenbank" implementiert, sodass der Chatbot nun mehr Aktivitäten vorschlagen kann.
+
+
