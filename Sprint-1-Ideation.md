@@ -16,7 +16,7 @@ Die später anzuzeigenden Elemente haben wir zunächst in einer Liste sortiert, 
 [![Conversation Design Canvas](https://github.com/ID-Start-Winter22/Turbo/blob/e7eb95647a623b12d50e74dbc6a31308ed7c978e/Design/Conversation%20Design%20Systems.PNG)](https://miro.com/app/board/uXjVP-pEp8g=/)
 
 ## Conversation Design Worksheet
-![Conversation Design Worksheet](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20worksheet.PNG)
+[![Conversation Design Worksheet](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20worksheet.PNG)](https://miro.com/app/board/uXjVP-pEp8g=/)
 
 ## Geschichte
 Turbo ist nicht nur ein wunderbarer Helfer wenn man mal nicht weiß, was man als nächstes machen kann, er hat auch noch eine schöne Geschichte zu sich, die er euch kurz erzählen möchte.
