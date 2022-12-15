@@ -12,7 +12,7 @@ Die später anzuzeigenden Elemente haben wir zunächst in einer Liste sortiert, 
 
 # MVA Minimum Viable Assistant
 ## Conversation Design Canvas
-![Conversation Design Canvas](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20Systems.PNG)
+![[Conversation Design Canvas](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20Systems.PNG)](https://miro.com/app/board/uXjVP-pEp8g=/)
 
 ## Conversation Design Worksheet
 ![Conversation Design Worksheet](https://github.com/ID-Start-Winter22/chat-team-6/blob/ddd1e30b99218c2014242cd2ffa6572957fd0df3/Design/Conversation%20Design%20worksheet.PNG)
