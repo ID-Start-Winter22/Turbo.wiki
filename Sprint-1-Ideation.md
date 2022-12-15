@@ -1,11 +1,11 @@
 # User Stories
 ## Aktivitäten Auswahl
 
-Wir haben die verschiedenen Pfade, die eine Person bei Benutzung des Chatbots, durchlaufen kann, mithilfe einer Mindmap visualisiert.
+Um die verschiedenen Pfade, die ein Nutzer gehen kann, zu visualisieren, wurde ein Baumdiagramm dazu erstellt.
 
 [MindMap Aktivitäten](https://miro.com/app/board/uXjVP_nffeM=/?share_link_id=386661299884)
 
-Die später anzuzeigenden Elemente haben wir zunächst in einer Liste sortiert, damit diese lediglich noch in den Code eingefügt werden müssen.
+Die später anzuzeigenden Elemente wurden zunächst in einer Liste sortiert, damit diese einfacher in den Code eingefügt werden können.
 
 [Aktivitäten Tabelle](https://righteous-parade-6c7.notion.site/Aktivit-ten-e864064ce4414b69be7d6258a02e2302)
 
