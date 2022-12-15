@@ -22,3 +22,4 @@ Die später anzuzeigenden Elemente haben wir zunächst in einer Liste sortiert, 
 Turbo ist nicht nur ein wunderbarer Helfer wenn man mal nicht weiß, was man als nächstes machen kann, er hat auch noch eine schöne Geschichte zu sich, die er euch kurz erzählen möchte.
 
 ![Story 1](https://github.com/ID-Start-Winter22/Turbo/blob/9f6b5c3c8ee8bf1882e2e3a745bc5590fff2fd60/Design/Turbo%20Geschichte%201.jpg)
+![Story 2](https://github.com/ID-Start-Winter22/Turbo/blob/9f6b5c3c8ee8bf1882e2e3a745bc5590fff2fd60/Design/Turbo%20Geschichte%202.jpg)
