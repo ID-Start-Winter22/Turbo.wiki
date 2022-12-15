@@ -24,3 +24,10 @@ Turbo ist nicht nur ein wunderbarer Helfer wenn man mal nicht weiß, was man als
 ![Story 1](https://github.com/ID-Start-Winter22/Turbo/blob/9f6b5c3c8ee8bf1882e2e3a745bc5590fff2fd60/Design/Turbo%20Geschichte%201.jpg)
 ![Story 2](https://github.com/ID-Start-Winter22/Turbo/blob/9f6b5c3c8ee8bf1882e2e3a745bc5590fff2fd60/Design/Turbo%20Geschichte%202.jpg)
 ![Story 3](https://github.com/ID-Start-Winter22/Turbo/blob/9f6b5c3c8ee8bf1882e2e3a745bc5590fff2fd60/Design/Turbo%20Geschichte%203.jpg)
+
+##Dialoggestaltung
+Damit sich der Chatbot mehr wie ein Mensch verhält und einen ausgeprägteren Charakter erhält, wurden dessen Dialoge weiter verbessert und daran angepasst, wie ein Nutzer mit dem Chatbot schreibt
+
+##Logodesign
+Damit auch unser Logo noch besser auf den Charakter des Chatbots passt, haben wir uns dazu entschieden von dem minimalistischen, zweidimensionalen Icon weg zu gehen. Dafür haben wir eine 3D modellierte Figur unserer Schnecke erstellt, die als neues Maskottchen und Logodesign dient. Diese soll den Nutzer motivieren können etwas zu erleben und verleiht dem Chatbot mehr Persönlichkeit. Sie fühlt sich eher an wie eine lebende Person, mit der man sich wie mit einem Menschen unterhalten kann. 
+In dem Zuge des neuen Logos, haben wir uns auch dazu entschieden, von dem auf Dauer doch eher anstrengend wirkenden Grün, zu einem anderen farblichen Ton zu wechseln.
