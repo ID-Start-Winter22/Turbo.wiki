@@ -1,7 +1,7 @@
-#Design
-##Usability Testing
-##Look&Feel
-##"digitales Zuhause"
+# Design
+## Usability Testing
+## Look&Feel
+## "digitales Zuhause"
 
-#Implementierung
+# Implementierung
 ##
