@@ -1,7 +1,8 @@
 # Design
 ## Usability Testing
-## Look&Feel
+
 ## "digitales Zuhause"
+## neues Logo
 
 # Implementierung
 ##
