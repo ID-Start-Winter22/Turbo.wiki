@@ -1,10 +1,12 @@
 # Design
 ## Usability Testing
 Es wurden drei Personen, nach der Nutzung des Chatbots befragt. Dabei gab es schon einige gute Erkenntnisse, die schon auf den ersten Blick zu sehen waren, jedoch sind wir noch zu keiner genauen Auswertung gekommen.
-[Usability Testing](https://miro.com/app/board/uXjVP-pEp8g=/)
+[![Usability Testing](https://github.com/ID-Start-Winter22/Turbo/blob/82d47b43b1f575e414fbd78f17b496024d4b1442/Design/Usability%20Testing.PNG)](https://miro.com/app/board/uXjVP-pEp8g=/)
 
-## "digitales Zuhause"
 ## neues Logo
+## User Interface
+## "digitales Zuhause"
+Für das digitale Zuhause, soll ein Plakat angefertigt werden, das sich an dem User Interface orientiert, allerdings ist dieses noch nicht ganz ausgearbeitet, weswegen das "digitale Zuhause" noch nicht angefertigt werden konnte.
 
 # Implementierung
 Insgesamt wurden die einzelnen User Stories auf die zuvor konzipierten Fragen angepasst, sodass nun nach "drinnen oder draußen", "Geld ausgeben oder kein Geld ausgeben", "alleine oder zu mehreren" und schließlich den Kategorien "Natur, Sport, Kultur, oder Entertainment" gefragt wird und daraufhin ein Ergebnis geliefert wird. Auch dieses wurde um einige Beispiele erweitert.
