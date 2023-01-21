@@ -1,8 +1,9 @@
 # Design
 ## Usability Testing
-Es wurden drei Personen, nach der Nutzung des Chatbots befragt. Dabei gab es schon einige gute Erkenntnisse, die schon auf den ersten Blick zu sehen waren, jedoch sind wir noch zu keiner genauen Auswertung gekommen.
+Es wurden drei Personen, nach der Nutzung des Chatbots befragt. Dabei ist herausgekommen, dass viele Punkte schon sehr gut funktionieren, allerdings auch noch kleine Verbesserungen nötig sind.
 [![Usability Testing](https://github.com/ID-Start-Winter22/Turbo/blob/82d47b43b1f575e414fbd78f17b496024d4b1442/Design/Usability%20Testing.PNG)](https://miro.com/app/board/uXjVP-pEp8g=/)
-https://github.com/ID-Start-Winter22/Turbo/blob/0c51fb459cab1d6e54b90a85c6c0838c5c149f2d/Design/Usability%20Testing%202.PNG
+[![Usability Testing](https://github.com/ID-Start-Winter22/Turbo/blob/0c51fb459cab1d6e54b90a85c6c0838c5c149f2d/Design/Usability%20Testing%202.PNG)](https://miro.com/app/board/uXjVP-pEp8g=/)
+[![Usability Testing](https://github.com/ID-Start-Winter22/Turbo/blob/0c51fb459cab1d6e54b90a85c6c0838c5c149f2d/Design/Auswertung%20UT.PNG)](https://miro.com/app/board/uXjVP-pEp8g=/)
 
 ## neues Logo
 ## User Interface
