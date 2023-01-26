@@ -11,7 +11,9 @@ Für das UI haben wir uns überlegt unser gerendertes "Maskottchen" vor der Skyl
 ![Ideen UI](https://github.com/ID-Start-Winter22/Turbo/blob/676de032e367831bedf17b3c1b89b4aad49ae823/Design/Ideen%20UI.PNG)
 ![](https://i.ibb.co/kD8bthp/IMG-7307.jpg)
 ## "digitales Zuhause"
-![](https://i.ibb.co/GWqgTnS/15761607-E3-B2-419-B-9340-28-BFF8989949.jpg)
+
+![](https://i.ibb.co/ZxvTsFj/98-E747-F4-0-DF4-404-B-8914-4-BD8-A2-FF2-FCA.jpg)
+
 
 # Implementierung
 Insgesamt wurden die einzelnen User Stories auf die zuvor konzipierten Fragen angepasst, sodass nun nach "drinnen oder draußen", "Geld ausgeben oder kein Geld ausgeben", "alleine oder zu mehreren" und schließlich den Kategorien "Natur, Sport, Kultur, oder Entertainment" gefragt wird und daraufhin ein Ergebnis geliefert wird. Auch dieses wurde um einige Beispiele erweitert.
