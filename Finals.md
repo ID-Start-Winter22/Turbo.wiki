@@ -7,6 +7,8 @@ Das mit Blender designte Modell von Turbo, wurde noch final überarbeitet, sodas
 ## User Interface final gestalten und Implementieren
 Für das User Interface haben wir uns doch noch einmal umentschieden und sind zu folgendem Ergebnis gekommen:
 ![UI](https://github.com/ID-Start-Winter22/Turbo/blob/89145e68a41ec1e9767dc27f376e3b2e352fc768/Design/UI.jpg)
-Dieses haben wir anschließend in die HTML-Datei mithilfe von CSS Eigenschaften eingefügt
+
+Die einzelnen Elemente die zu sehen sind, stellen jeweils Aktivitäten von München dar.
+Das User Interface haben wir anschließend in die HTML-Datei mithilfe von CSS Eigenschaften eingefügt
 ## API funktionsfähig anbinden
 ## Chatbot auf AWS Server laufen lassen
